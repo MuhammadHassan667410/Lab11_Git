@@ -1,5 +1,5 @@
-number_1 = int(input("Enter the first number: "))
-number_2 = int(input("Enter the second number: "))
+number1 = int(input("Enter the first number: "))
+number2 = int(input("Enter the second number: "))
 
 def add_numbers(num1, num2):
     return num1 + num2
