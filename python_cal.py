@@ -1,5 +1,5 @@
-number1 = int(input("Enter the first number: "))
-number2 = int(input("Enter the second number: "))
+number_1 = int(input("Enter the first number: "))
+number_2 = int(input("Enter the second number: "))
 
 def add_numbers(num1, num2):
     return num1 + num2
@@ -20,6 +20,8 @@ def calculate_percentage(num1, num2):
     if num2 == 0:
         return "Error: Division by zero is not allowed."
     return (num1 / num2) * 100
+def power_numbers(num1, num2):
+    return num1 ** num2
 
 while True:
     print("\nWelcome to the Python Calculator!")
@@ -30,9 +32,10 @@ while True:
     print("4. Divide")
     print("5. Check Even/Odd")
     print("6. Calculate Percentage")
-    print("7. Exit")
+    print("7. Power (Exponent)")
+    print("8. Exit")
 
-    choice = int(input("Enter your choice (1-7): "))
+    choice = int(input("Enter your choice (1-8): "))
 
     if choice == 1:
         result = add_numbers(number_1, number_2)
@@ -54,6 +57,9 @@ while True:
         result = calculate_percentage(number_1, number_2)
         print(f"{number_1} is {result}% of {number_2}.")
     elif choice == 7:
+        result = power_numbers(number_1, number_2)
+        print(f"{number_1} raised to the power {number_2} is: {result}")
+    elif choice == 8:
         print("Exiting the calculator.")
         print("Thank you for using the Python Calculator!")
         break
