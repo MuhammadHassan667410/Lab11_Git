@@ -1,5 +1,4 @@
-# Python CLI Calculator - Main Version
-
+# Python CLI Calculator (v2.0)
 
 
 \## Purpose
